@@ -1,0 +1,24 @@
+{application, culton_portfolio, [
+    {description, "Culton Ochieng's portfolio - built entirely in Erlang"},
+    {vsn, "0.1.0"},
+    {registered, [
+        cp_visitor_counter,
+        cp_beam_inspector,
+        cp_ws_registry,
+        cp_contact_store
+    ]},
+    {mod, {culton_portfolio_app, []}},
+    {applications, [
+        kernel,
+        stdlib,
+        cowboy,
+        jsx,
+        bbmustache
+    ]},
+    {env, [
+        {port, 8080}
+    ]},
+    {modules, []},
+    {licenses, ["MIT"]},
+    {links, [{"GitHub", "https://github.com/Cultonochieng/culton_portfolio"}]}
+]}.

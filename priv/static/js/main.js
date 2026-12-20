@@ -1,5 +1,5 @@
 // ============================================
-// CULTON OCHIENG — ALIEN TECH INTERACTIVE ENGINE
+// CULTON OCHIENG, ALIEN TECH INTERACTIVE ENGINE
 // ============================================
 
 (function() {

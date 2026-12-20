@@ -11,7 +11,7 @@ init(Req, #{page := Page} = State) ->
     {ok, Req2, State}.
 
 build_context(beam_viewer) ->
-    base_context(<<"BEAM Viewer — Live Erlang VM Introspection">>);
+    base_context(<<"BEAM Viewer, Live Erlang VM Introspection">>);
 build_context(_Page) ->
     Context = base_context(<<"Software Developer & Linguistics Student">>),
     Context#{
@@ -27,13 +27,13 @@ build_context(_Page) ->
         photo_url => <<"/static/images/Culton-scaled.webp">>,
 
         %% About
-        about_p1 => <<"I'm a software developer and Linguistics & IT student at Maseno University, graduating December 2026. I got into programming because I like building things that work — reliably, under load, without hand-holding.">>,
-        about_p2 => <<"I gravitate toward languages that force you to think about systems — Erlang for concurrency and fault tolerance, Rust for memory safety and performance, Python for getting things done fast. My linguistics background gives me a unique edge in NLP, content evaluation, and cross-cultural communication.">>,
+        about_p1 => <<"I'm a software developer and Linguistics & IT student at Maseno University, graduating December 2026. I got into programming because I like building things that work, reliably, under load, without hand-holding.">>,
+        about_p2 => <<"I gravitate toward languages that force you to think about systems, Erlang for concurrency and fault tolerance, Rust for memory safety and performance, Python for getting things done fast. My linguistics background gives me a unique edge in NLP, content evaluation, and cross-cultural communication.">>,
         about_p3 => <<"Previously interned at the Kenya Rural Roads Authority doing IT support. Currently building production systems as a full-stack developer. Looking for opportunities where I can build backend systems and distributed applications.">>,
 
         %% Quick facts
         location => <<"Migori County, Kenya">>,
-        education_short => <<"B.A. Linguistics & IT — Maseno University">>,
+        education_short => <<"B.A. Linguistics & IT, Maseno University">>,
         focus_areas => <<"Backend · Distributed Systems · Fault Tolerance">>,
         languages_spoken => <<"English (Advanced) · Swahili (Native)">>,
 
@@ -42,7 +42,7 @@ build_context(_Page) ->
             #{
                 role => <<"Full-Stack Developer">>,
                 company => <<"Pintorex Construction">>,
-                period => <<"2024 — Present">>,
+                period => <<"2024, Present">>,
                 location => <<"Remote">>,
                 description => <<"Building and maintaining a production Node.js/Express web application with Tailwind CSS frontend. Implemented authentication with bcrypt, security hardening with Helmet.js, rate limiting, and a document generation system. The site serves as both a public-facing website and a secure client portal.">>,
                 tech_tags => [
@@ -57,7 +57,7 @@ build_context(_Page) ->
             #{
                 role => <<"IT Support Intern">>,
                 company => <<"Kenya Rural Roads Authority (KeRRA)">>,
-                period => <<"May — Jul 2025">>,
+                period => <<"May, Jul 2025">>,
                 location => <<"Migori, Kenya">>,
                 description => <<"Provided comprehensive IT support for the regional office. Troubleshot hardware and software issues, managed data entry and digital scanning workflows, drafted technical reports, and maintained operational readiness of computer systems.">>,
                 tech_tags => [
@@ -131,7 +131,7 @@ build_context(_Page) ->
             },
             #{
                 project_name => <<"This Portfolio">>,
-                project_desc => <<"The site you're looking at right now. Built entirely in Erlang — Cowboy HTTP server, OTP supervision trees, live BEAM process visualization over WebSocket.">>,
+                project_desc => <<"The site you're looking at right now. Built entirely in Erlang, Cowboy HTTP server, OTP supervision trees, live BEAM process visualization over WebSocket.">>,
                 project_long => <<"No frameworks. Cowboy serves HTTP and WebSocket connections. bbmustache renders templates. A gen_server supervisor tree manages visitor counting, BEAM introspection, WebSocket registry, and contact storage via DETS. Deployed to Fly.io in Johannesburg.">>,
                 project_url => <<"/beam">>,
                 project_tech => [
@@ -162,7 +162,7 @@ build_context(_Page) ->
             #{
                 cert_name => <<"Kenya Science & Engineering Fair">>,
                 cert_issuer => <<"National Science Fair">>,
-                cert_detail => <<"Position 1, Computer Science — 57th National Fair (2019)">>,
+                cert_detail => <<"Position 1, Computer Science, 57th National Fair (2019)">>,
                 cert_icon => <<"trophy">>
             },
             #{
@@ -174,7 +174,7 @@ build_context(_Page) ->
 #{
                 cert_name => <<"Youth in Hospitality">>,
                 cert_issuer => <<"Hilton Nairobi">>,
-                cert_detail => <<"Careers@HiltonLive — Hospitality industry exposure (2018)">>,
+                cert_detail => <<"Careers@HiltonLive, Hospitality industry exposure (2018)">>,
                 cert_icon => <<"star">>
             }
         ],
@@ -184,13 +184,13 @@ build_context(_Page) ->
             #{
                 degree => <<"B.A. Linguistics & Information Technology">>,
                 institution => <<"Maseno University">>,
-                edu_period => <<"2022 — 2026 (Expected Dec 2026)">>,
+                edu_period => <<"2022, 2026 (Expected Dec 2026)">>,
                 is_current => true
             },
             #{
                 degree => <<"Kenya Certificate of Secondary Education (KCSE)">>,
                 institution => <<"Ofafa Jericho High School, Nairobi">>,
-                edu_period => <<"2017 — 2021">>,
+                edu_period => <<"2017, 2021">>,
                 is_current => false
             }
         ],
